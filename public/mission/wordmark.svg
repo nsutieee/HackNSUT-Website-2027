@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 877 104" fill="none">
+  <title>HackNSUT ’27 proposed edition wordmark</title>
+  <defs>
+    <linearGradient id="metal" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff"/><stop offset="1" stop-color="#c5d0e7"/></linearGradient>
+  </defs>
+  <g fill="url(#metal)">
+    <path d="M0 12 12 0h9v40h36V0h21v104H57V61H21v43H0Z"/>
+    <path fill-rule="evenodd" d="M87 104 115 0h37l28 104h-22l-7-25h-35l-7 25Zm34-45h25l-11-40h-3Z"/>
+    <path d="M201 0h56l15 15v18h-21V21h-44v62h44V71h21v18l-15 15h-56l-15-15V15Z"/>
+    <path d="M284 0h21v41h7l30-41h25l-37 51 39 53h-27l-30-42h-7v42h-21Z"/>
+    <path d="M380 0h22l42 66V0h21v104h-22l-42-66v66h-21Z"/>
+    <path d="M492 0h52l15 15v16h-21V21h-40v20h46l15 15v33l-15 15h-52l-15-15V73h21v10h40V62h-46l-15-15V15Z"/>
+    <path d="M571 0h21v83h43V0h21v89l-15 15h-55l-15-15Z"/>
+    <path d="M665 0h85l-12 21h-20v83h-21V21h-32Z"/>
+  </g>
+  <g fill="#77dce8" transform="translate(762 2)">
+    <path d="M0 0h12L7 16H0ZM26 0h26l8 8v14l-8 8H33v11h27v11H22V23l7-4h20v-8H22V4Zm45 0h44v11L91 52H78l24-41H71Z"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" fill="none">
+  <defs>
+    <linearGradient id="alloy" x1="30" y1="-88" x2="55" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e4e8fc"/><stop offset=".18" stop-color="#738698"/><stop offset=".40" stop-color="#37485f"/><stop offset=".63" stop-color="#536783"/><stop offset=".68" stop-color="#172638"/><stop offset="1" stop-color="#080d1b"/>
+    </linearGradient>
+    <linearGradient id="dark" x2=".7" y2="1"><stop stop-color="#43526e"/><stop offset="1" stop-color="#0a1020"/></linearGradient>
+    <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#286078"/><stop offset="1" stop-color="#111832"/></linearGradient>
+    <pattern id="cells" width="19" height="14" patternUnits="userSpaceOnUse"><path d="M1 1h16v11H1z" fill="url(#blue)" stroke="#74a6bb" stroke-opacity=".6" stroke-width=".65"/><path d="M9 1v11" stroke="#86afcd" stroke-opacity=".35" stroke-width=".65"/></pattern>
+    <radialGradient id="lamp"><stop stop-color="#b7faff" stop-opacity=".9"/><stop offset=".18" stop-color="#77dce8" stop-opacity=".48"/><stop offset="1" stop-color="#77dce8" stop-opacity="0"/></radialGradient>
+    <g id="panel">
+      <path d="M-112-72h224l16 11V8l-16 12h-224l-16-12v-69Z" fill="#111a2a" stroke="#7386a1" stroke-width="2"/>
+      <path d="M-118-62h108V9h-108Zm128 0h108V9H10Z" fill="url(#cells)"/>
+      <path d="M-116-69h228M-116 16h228M0-68v84" stroke="#8493a8" stroke-width="1.5"/>
+      <path d="M-4 18h8v23h-8z" fill="#7889a3"/>
+    </g>
+  </defs>
+  <g transform="translate(463 363) rotate(-22)">
+    <path d="M-8-189h16v365H-8z" fill="#708396" stroke="#c7d5e8"/>
+    <use href="#panel" transform="translate(-166 -164) scale(.92 .8)"/>
+    <use href="#panel" transform="translate(161 -164) scale(.92 .8)"/>
+    <use href="#panel" transform="translate(-166 177) scale(.92 -.8)"/>
+    <use href="#panel" transform="translate(161 177) scale(.92 -.8)"/>
+    <path d="M-166-141H161v10h-327zm0 265h327v10h-327z" fill="url(#alloy)" stroke="#8493a8" stroke-width="1"/>
+    <path d="M-46-134 46 126M46-134-46 126M-29-134v260M29-134v260" stroke="#9aaebc" stroke-width="2"/>
+    <path d="M-310-16h91l24 15-24 15h-91l-17-9V-7zM237-18h69l22 13v14l-22 11h-69l-20-18z" fill="url(#alloy)" stroke="#9caec8"/>
+    <path d="M-254-35-209-58h373l74 25 35 48-65 31h-383l-62-16-30-34Z" fill="url(#alloy)" stroke="#c3d0e1" stroke-width="1.4"/>
+    <path d="M-251-6-195 12h420l43-1-60 35h-383l-62-16Z" fill="url(#dark)"/>
+    <path d="M-194-49h338l58 21h-398l-29-7z" fill="#c5d2df" opacity=".26"/>
+    <path d="M-201-13h67l9 9h-76zm274 0h62l11 9H73zm86 0h38l15 9h-50z" fill="#b0eafa"/>
+    <path d="M-202 23h386m-331-78v99m163-99v99m137-93v88M-249 8l25 11" stroke="#aeb9c9" stroke-opacity=".69" stroke-width="1.4"/>
+    <path d="M-85-64h126l21 19v77l-20 17H-85l-20-19v-72z" fill="url(#alloy)" stroke="#aabfcd" stroke-width="1.8"/>
+    <ellipse cx="-88" cy="-8" rx="17" ry="44" fill="#17253b" stroke="#94a5b7" stroke-width="1.6"/>
+    <ellipse cx="-91" cy="-8" rx="8" ry="30" fill="#0b1423" stroke="#77dce8" stroke-width="1.4"/>
+    <path d="M-64-55h94m-90 12h82m-82 66h87M43-53v79" stroke="#cfd4e6" stroke-opacity=".75"/>
+    <path d="M-59-20h78l14 8H-55zm8 13h68l11 5h-75z" fill="#93e1ee"/>
+    <path d="M38-68v-40m0 7 20-11m-21 13-23-10M147 45v29l18 10M-191 45v22l-36 19" stroke="#a4b8c7" stroke-width="2"/>
+    <path d="M-242 23h7m19 5h7m256 4h8m143-1h7m15-11h9" stroke="#e5c47b" stroke-width="2"/>
+    <circle cx="-93" cy="-9" r="43" fill="url(#lamp)"/>
+    <circle cx="137" cy="-8" r="27" fill="url(#lamp)"/>
+    <circle cx="37" cy="-109" r="2.5" fill="#e5c47b"/>
+    <circle cx="74" cy="-9" r="2.4" fill="#b7faff"/>
+  </g>
+</svg>
